@@ -1,0 +1,26 @@
+#title {
+    color:rgb(171, 3, 255);
+}
+#me {
+    color:rgb(227, 50, 250);
+}
+#happe {
+    color:rgb(234, 0, 255);
+}
+#sad {
+    color:rgb(231, 20, 255)
+}
+#haj {
+    color:rgb(226, 30, 213)
+}
+#opo {
+    color:rgb(153, 0, 255)
+}
+.myprofile {
+    width: 200px;
+    height: auto;
+    border-radius: 100px; 
+}
+body{
+    text-align: center;
+}
